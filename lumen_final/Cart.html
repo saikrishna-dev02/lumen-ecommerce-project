@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumen - Cart</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  <link rel="stylesheet" href="./Cart.css" />
+</head>
+<body>
+
+  <nav>
+    <aside class="logo_container">
+      <div class="logo">L</div>
+      <h1>Lumen</h1>
+    </aside>
+
+    <button class="continue_btn">
+      <i class="fa-solid fa-arrow-left"></i>
+      Continue Shopping
+    </button>
+  </nav>
+
+  <main>
+    <section class="cart_left">
+      <div class="cart_header">
+        <div>
+          <h1>Shopping Cart</h1>
+          <p class="cart_length">0 Items</p>
+        </div>
+      </div>
+
+      <div class="cart_items_container"></div>
+    </section>
+
+    <section class="order_summary_container">
+      <h2>Order Summary</h2>
+
+      <div class="summary_row">
+        <span>Subtotal</span>
+        <strong class="total_price">$0.00</strong>
+      </div>
+
+      <div class="summary_row">
+        <span>Shipping</span>
+        <strong>Free</strong>
+      </div>
+
+      <hr>
+
+      <div class="summary_row final_total">
+        <span>Total</span>
+        <strong class="total_price">$0.00</strong>
+      </div>
+
+      <button class="place_order_btn">Place Order</button>
+    </section>
+  </main>
+
+  <script src="./Cart.js"></script>
+</body>
+</html>

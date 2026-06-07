@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumen - Products</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <nav id="navbar">
+    <div id="logo_box">
+      <div id="logo">L</div>
+      <h1>Lumen</h1>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Search products..." />
+
+    <button id="cartBtn">
+      🛒 Cart <span id="cartCount">0</span>
+    </button>
+  </nav>
+
+  <section id="hero_section">
+    <div id="hero_left">
+      <span>Premium Ecommerce Store</span>
+      <h1>Discover Products<br>You’ll Love</h1>
+      <p>Explore trending products with smooth search, category filtering, and cart experience.</p>
+      <button id="shopNowBtn">Shop Now</button>
+    </div>
+
+    <div id="hero_right">
+      <div class="hero_circle"></div>
+      <img src="https://pngimg.com/uploads/headphones/headphones_PNG7645.png" alt="Headphones">
+    </div>
+  </section>
+
+  <section id="product_section">
+    <div class="section_title">
+      <div>
+        <h1>Featured Products</h1>
+        <p id="productCount">Loading products...</p>
+      </div>
+    </div>
+
+    <div id="btn_container2"></div>
+    <div id="card_container"></div>
+  </section>
+
+  <script src="./script.js"></script>
+</body>
+</html>
